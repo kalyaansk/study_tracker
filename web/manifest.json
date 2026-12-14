@@ -1,0 +1,35 @@
+{
+    "name": "Study Tracker",
+    "short_name": "Study Tracker",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0B4A56",
+    "theme_color": "#0B4A56",
+    "description": "Distraction-free Luminous Liquid Glass study timer, time-block calendar, and analytics workspace.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
